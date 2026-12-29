@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity Homelab — Proxmox
+# Cybersecurity Homelab — Proxmox
 
 A personal lab that reproduces a small, segmented enterprise network to practice
 **Active Directory**, **penetration testing**, **digital forensics**, and detection
